@@ -1,0 +1,140 @@
+17:33:03.306 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:33:03.322 [main] DEBUG com.intuit.karate.Suite - waiting for 4 features to complete
+17:33:05.025 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+17:33:05.025 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+17:33:05.025 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+17:33:05.025 [pool-2-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+17:33:05.125 [pool-2-thread-4] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/pets/addPet.feature - call by tag at line 6: add_successful_pet
+17:33:05.125 [pool-2-thread-2] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/pets/addPet.feature - call by tag at line 6: add_successful_pet
+17:33:05.720 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/findByStatus?status=sold
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.8)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:33:05.720 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 138
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.8)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"}
+
+17:33:05.720 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 138
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.8)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"}
+
+17:33:05.720 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 138
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.8)
+1 > Accept-Encoding: gzip,deflate
+{"id":0,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"}
+
+17:33:06.723 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 987
+1 < 200
+1 < Date: Sat, 09 May 2026 22:33:06 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"}
+
+17:33:06.724 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 997
+1 < 200
+1 < Date: Sat, 09 May 2026 22:33:06 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"}
+
+17:33:06.724 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 997
+1 < 200
+1 < Date: Sat, 09 May 2026 22:33:06 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"category":{"id":0,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"}
+
+17:33:06.791 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+1 > PUT https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 62
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.8)
+1 > Accept-Encoding: gzip,deflate
+{"id":9223372036854775807,"name":"doggie mod","status":"sold"}
+
+17:33:06.808 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1084
+1 < 200
+1 < Date: Sat, 09 May 2026 22:33:06 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+[{"id":1778355125,"category":{"id":1778355125,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355125,"name":"blank"}],"status":"sold"},{"id":1778355127,"category":{"id":1778355127,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355127,"name":"blank"}],"status":"sold"},{"id":1778355147,"category":{"id":1778355147,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355147,"name":"blank"}],"status":"sold"},{"id":1778355149,"category":{"id":1778355149,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355149,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778355243,"category":{"id":1778355243,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355243,"name":"blank"}],"status":"sold"},{"id":1778355298,"category":{"id":1778355298,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355298,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":13,"category":{"id":0,"name":"cats"},"photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"sold"},{"id":1778355558,"category":{"id":1778355558,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355558,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778355798,"category":{"id":1778355798,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355798,"name":"blank"}],"status":"sold"},{"id":1778355799,"category":{"id":1778355799,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355799,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778355819,"category":{"id":1778355819,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355819,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778355823,"category":{"id":1778355823,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778355823,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":9223372036854775435,"category":{"id":-20925210,"name":"consectetur"},"name":"doggie","photoUrls":["non Duis esse","Ut"],"tags":[{"id":-11322956,"name":"eiusmod est esse"},{"id":7175563,"name":"qui est"}],"status":"sold"},{"id":16,"category":{"id":1,"name":"boy"},"name":"Tom","photoUrls":["https://upload.wikimedia.org/wikipedia/commons/0/0c/Deutscher_Sch%C3%A4ferhund-_portrait.JPG"],"tags":[{"id":16,"name":"nemeckaya ovcharka"}],"status":"sold"},{"id":1778357014,"category":{"id":1778357014,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778357014,"name":"blank"}],"status":"sold"},{"id":1778357017,"category":{"id":1778357017,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778357017,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":9223372036854775458,"category":{"id":-1545904,"name":"fishs"},"name":"nemo fish","photoUrls":["fugiat ex","https://img.freepik.com/free-vector/one-goldfish-on-white-background_1308-73185.jpg"],"tags":[{"id":78174477,"name":"sint aliquip"},{"id":34196593,"name":"tempor cillum incididunt exercitation veniam"}],"status":"sold"},{"id":666666777899666666,"category":{"id":0,"name":"Elandor"},"name":"Keleborn","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"sold"},{"id":1778358534,"category":{"id":1778358534,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778358534,"name":"blank"}],"status":"sold"},{"id":1778358537,"category":{"id":1778358537,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778358537,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":9223372036854775633,"category":{"id":123,"name":"bulldogs"},"name":"Lucky","photoUrls":["string"],"tags":[{"id":123,"name":"Good boy"},{"id":123,"name":"Lakier"}],"status":"sold"},{"id":9223372036854775732,"category":{"id":123,"name":"Lucky"},"name":"Lucky","photoUrls":["string"],"tags":[{"id":123,"name":"Lucky"}],"status":"sold"},{"id":1778359745,"category":{"id":1778359745,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778359745,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778359826,"category":{"id":1778359826,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778359826,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778360049,"category":{"id":1778360049,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778360049,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":24364310,"category":{"id":-12307344,"name":"kitten бфрмалейка"},"name":"kitten1","photoUrls":["dolor in","occaecat dolore consectetur adipisicing"],"tags":[{"id":-22679152,"name":"non ex"},{"id":33284191,"name":"sed pariatur in"}],"status":"sold"},{"id":70119872,"category":{"id":93142102,"name":"Змея"},"name":"Анаконда","photoUrls":["mollit","https://irecommend.ru/sites/default/files/product-images/98227/3lJyZagay9aoxv06o6TJCQ.jpg"],"tags":[{"id":-19037377,"name":"deserunt veniam nulla reprehenderit"},{"id":51503358,"name":"ullamco aliqua Excepteur cillum"}],"status":"sold"},{"id":70119872000,"category":{"id":93142102,"name":"Заяц французский 2"},"name":"LAPIN LAPIN","photoUrls":["mollit","https://irecommend.ru/sites/default/files/product-images/98227/3lJyZagay9aoxv06o6TJCQ.jpg"],"tags":[{"id":-19037377,"name":"deserunt veniam nulla reprehenderit"},{"id":51503358,"name":"ullamco aliqua Excepteur cillum"}],"status":"sold"},{"id":23437566,"category":{"id":-46393995,"name":"ex ea culpa"},"name":"doggie","photoUrls":["ut ex veniam dolor","in aliquip"],"tags":[{"id":91638732,"name":"Excepteur ea commodo esse"},{"id":42980181,"name":"nulla officia ut labore"}],"status":"sold"},{"id":23327731,"category":{"id":-92357313,"name":"reprehenderit ut nostrud ut"},"name":"doggie","photoUrls":["Lorem laboris","laboris"],"tags":[{"id":89386643,"name":"elit esse cillum"},{"id":-23396785,"name":"minim consectetur"}],"status":"sold"},{"id":71551342,"category":{"id":14955550,"name":"ipsum do amet"},"name":"doggie","photoUrls":["dolore dolor","pariatur elit ea"],"tags":[{"id":-17398234,"name":"non ex"},{"id":-32010324,"name":"ut culpa aliqua est non"}],"status":"sold"},{"id":2022000,"category":{"id":0,"name":"bird"},"name":"Star","photoUrls":["string"],"tags":[{"id":0,"name":"shy"}],"status":"sold"},{"id":82188160,"category":{"id":81640824,"name":"nisi exercitation reprehenderit dolore"},"name":"doggie","photoUrls":["proident eu enim","mollit cillum nisi"],"tags":[{"id":6316356,"name":"laborum magn"},{"id":73149614,"name":"veniam fugiat amet si"}],"status":"sold"},{"id":33377689,"category":{"id":-5871190,"name":"in voluptate velit proident"},"name":"doggie","photoUrls":["amet in","aute in"],"tags":[{"id":-26593919,"name":"tempor eiusmod ipsum"},{"id":78722837,"name":"in sit ullamco aliqua qui"}],"status":"sold"},{"id":9223372036854773917,"category":{"id":0,"name":"string"},"name":"boss2.0","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"sold"},{"id":777123,"category":{"id":777123,"name":"fish"},"name":"Nemo","photoUrls":["https://img1.fonwall.ru/o/hl/sea-photography-flower-underwater.jpeg?route=mid&amp;h=750","https://img1.fonwall.ru/o/hl/sea-photography-flower-underwater.jpeg?route=mid&amp;h=750"],"tags":[{"id":123,"name":"priff"},{"id":123,"name":"ribka"}],"status":"sold"},{"id":1711982,"category":{"id":52551857,"name":"non Lorem tempor"},"name":"doggie","photoUrls":["veniam","reprehenderit commodo proident occaecat"],"tags":[{"id":-12689894,"name":"veniam mollit"},{"id":-27514803,"name":"sed ullamco ut"}],"status":"sold"},{"id":5644444,"category":{"id":566555,"name":"nulla minim laborum deserunt"},"name":"Собака","photoUrls":["anim ullamco laborum eu","eiusm"],"tags":[{"id":10156776,"name":"cillum adipisicing"},{"id":-53013483,"name":"sit Ut enim dolore"}],"status":"sold"},{"id":24572652,"category":{"id":70314021,"name":"adipisicing dolore"},"name":"doggie","photoUrls":["magna dolor Ut in","in eiusm"],"tags":[{"id":85643839,"name":"aliquip sit dolor"},{"id":-89364963,"name":"elit id reprehenderit eiusmod exercitation"}],"status":"sold"},{"id":38541659,"category":{"id":-70999792,"name":"dolore aliqua irure"},"name":"doggie","photoUrls":["cupidatat quis","ipsum deserunt"],"tags":[{"id":96985450,"name":"proident adipisicing officia"},{"id":-17203769,"name":"sunt reprehenderit"}],"status":"sold"},{"id":87705905,"category":{"id":22032096,"name":"reprehenderit in minim"},"name":"doggie","photoUrls":["cillum Ut ","et adipisicing consequat"],"tags":[{"id":-14103627,"name":"reprehenderit"},{"id":47181501,"name":"occaecat"}],"status":"sold"},{"id":33845545,"category":{"id":-13100367,"name":"deserunt aute irure"},"name":"doggie","photoUrls":["dolore reprehenderit adipisicing sed","tempor irure consectetur amet"],"tags":[{"id":-43225306,"name":"laborum proident Excepteur"},{"id":-7466415,"name":"ut in cupidatat laboris"}],"status":"sold"},{"id":52931566,"category":{"id":91307171,"name":"sint aliqua"},"name":"doggie","photoUrls":["ut culpa null","quis"],"tags":[{"id":-40794559,"name":"velit proident nulla"},{"id":-14228534,"name":"ess"}],"status":"sold"},{"id":76621170,"category":{"id":16364966,"name":"Ut cupidatat velit irure minim"},"name":"doggie","photoUrls":["dolore quis","elit ea aliqua dolor adipisicing"],"tags":[{"id":24591216,"name":"ullamco magna laborum ut"},{"id":52512638,"name":"sunt non Lorem"}],"status":"sold"},{"id":51338511,"category":{"id":43003430,"name":"ex ullamco"},"name":"doggie","photoUrls":["sit ipsum","nulla eu aliqua incididunt"],"tags":[{"id":1864541,"name":"anim elit amet"},{"id":98553871,"name":"ut"}],"status":"sold"},{"id":40010473,"category":{"id":-13430874,"name":"in fugiat ipsum"},"name":"doggie","photoUrls":["proident sed ut","aute laboris elit occaecat aliquip"],"tags":[{"id":-64712721,"name":"ad"},{"id":40504054,"name":"in"}],"status":"sold"},{"id":90369791,"category":{"id":-28594492,"name":"ad"},"name":"doggie","photoUrls":["nulla ipsum dolor","cillum"],"tags":[{"id":16964237,"name":"velit aliquip occaecat voluptate"},{"id":-32143651,"name":"sed nulla sint"}],"status":"sold"},{"id":62751340,"category":{"id":-37441254,"name":"aute cillum voluptate veniam"},"name":"doggie","photoUrls":["mollit veniam","dolor enim reprehenderit"],"tags":[{"id":91709679,"name":"anim adipisicing"},{"id":919209,"name":"sint anim"}],"status":"sold"},{"id":38480305,"category":{"id":-59161747,"name":"Duis voluptate consequat"},"name":"doggie","photoUrls":["ex enim ","nisi est"],"tags":[{"id":49121599,"name":"non anim exercitation"},{"id":2672065,"name":"sint"}],"status":"sold"},{"id":79897977,"category":{"id":-43696612,"name":"exercitation"},"name":"doggie","photoUrls":["dolor","velit voluptate"],"tags":[{"id":59218385,"name":"aliqua"},{"id":72829050,"name":"nostrud ut"}],"status":"sold"},{"id":9,"category":{"id":0,"name":"cats"},"name":"King Kong","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"sold"},{"id":2179,"category":{"id":1513,"name":"string"},"name":"doggie","photoUrls":["string","stringwhscheck"],"tags":[{"id":3364,"name":"string"},{"id":6942,"name":"string"}],"status":"sold"},{"id":1778361952,"category":{"id":1778361952,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778361952,"name":"blank"}],"status":"sold"},{"id":1778361955,"category":{"id":1778361955,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778361955,"name":"swagger-codegen-python-pet-tag"}],"status":"sold"},{"id":1778362267,"category":{"id":1778362267,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778362267,"name":"blank"}],"status":"sold"},{"id":49199499,"category":{"id":20305865,"name":"et cupidatat nisi incididunt"},"name":"doggie","photoUrls":["sunt esse consequat","Ut nostrud anim adipisicing"],"tags":[{"id":33995919,"name":"tempor non nostrud"},{"id":-54707686,"name":"qui pariatur"}],"status":"sold"},{"id":50,"category":{"id":2,"name":"dog_category50"},"name":"dognamesold","photoUrls":["string"],"tags":[{"id":51,"name":"dognamesold"}],"status":"sold"},{"id":36872199,"category":{"id":87131763,"name":"consectetur"},"name":"doggie","photoUrls":["officia","fugiat Duis sint"],"tags":[{"id":-32111804,"name":"sit consectetur"},{"id":-4313164,"name":"consectetur nulla laborum id"}],"status":"sold"},{"id":62348053,"category":{"id":38125450,"name":"in ipsum eu exercitation"},"name":"doggie","photoUrls":["reprehenderit velit enim voluptate","sit aliquip"],"tags":[{"id":-75638954,"name":"Ut"},{"id":-32534044,"name":"occaecat qui commodo"}],"status":"sold"},{"id":1778364618,"category":{"id":1778364618,"name":"dog"},"name":"hello kity","photoUrls":["http://foo.bar.com/1","http://foo.bar.com/2"],"tags":[{"id":1778364618,"name":"blank"}],"status":"sold"},{"id":300,"category":{"id":1,"name":"Ponny"},"name":"Jenny","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"sold"},{"id":330929,"category":{"id":1,"name":"Dogs"},"name":"UpdatedDog-330929","photoUrls":["https://example.com/photo1.jpg"],"tags":[{"id":1,"name":"test-tag"}],"status":"sold"},{"id":321967,"category":{"id":1,"name":"Dogs"},"name":"UpdatedDog-321967","photoUrls":["https://example.com/photo1.jpg"],"tags":[{"id":1,"name":"test-tag"}],"status":"sold"},{"id":369392,"category":{"id":1,"name":"Dogs"},"name":"UpdatedDog-369392","photoUrls":["https://example.com/photo1.jpg"],"tags":[{"id":1,"name":"test-tag"}],"status":"sold"}]
+
+17:33:06.853 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/9223372036854775807
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.8)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:33:07.103 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 312
+1 < 200
+1 < Date: Sat, 09 May 2026 22:33:06 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"name":"doggie mod","photoUrls":[],"tags":[],"status":"sold"}
+
+17:33:07.168 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 310
+1 < 200
+1 < Date: Sat, 09 May 2026 22:33:07 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":9223372036854775807,"name":"doggie mod","photoUrls":[],"tags":[],"status":"sold"}
+
+17:33:07.955 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 4 (3 remaining) classpath:examples/pets/addPet.feature
+17:33:08.211 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 4 (2 remaining) classpath:examples/pets/findPet.feature
+17:33:08.318 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 4 (1 remaining) classpath:examples/pets/findPetByStatus.feature
+17:33:08.493 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 4 (0 remaining) classpath:examples/pets/updatePet.feature

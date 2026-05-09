@@ -1,0 +1,5 @@
+examples\pets\FindPetByStatus.class
+examples\pets\UpdatePetRunner.class
+examples\ExamplesTest.class
+examples\pets\AddPetRunner.class
+examples\pets\FindPetRunner.class
